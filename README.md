@@ -5,9 +5,9 @@
 ---
 
 <!-- BADGES:START -->
-![Tecnologias](https://img.shields.io/badge/Tecnologias-14-blue)
+![Tecnologias](https://img.shields.io/badge/Tecnologias-15-blue)
 ![Guias unicas](https://img.shields.io/badge/Guias_unicas-3-blue)
-![Modulos](https://img.shields.io/badge/Modulos-93-blue)
+![Modulos](https://img.shields.io/badge/Modulos-100-blue)
 ![Categorias](https://img.shields.io/badge/Categorias-7-blue)
 <!-- BADGES:END -->
 
@@ -112,6 +112,14 @@ guide/
   infrastructure/server/tomcat/Modulo-09-Rendimiento-Monitorizacion.md
   infrastructure/server/tomcat/Modulo-10-Migracion.md
   infrastructure/server/tomcat/README.md
+  languages/java/Modulo-01-Fundamentos-Sintaxis-y-JVM.md
+  languages/java/Modulo-02-Programacion-Orientada-a-Objetos.md
+  languages/java/Modulo-03-Genericos-y-Colecciones.md
+  languages/java/Modulo-04-Entrada-Salida-y-Excepciones.md
+  languages/java/Modulo-05-Programacion-Funcional-y-Java-Moderno.md
+  languages/java/Modulo-06-Concurrencia-y-Paralelismo.md
+  languages/java/Modulo-07-Integracion-Operacion-y-Migracion.md
+  languages/java/README.md
   languages/kotlin/Modulo-01-Fundamentos-Sintaxis.md
   languages/kotlin/Modulo-02-Colecciones.md
   languages/kotlin/Modulo-03-POO.md
@@ -167,6 +175,7 @@ guide/
 | infrastructure | [Docker](./guide/infrastructure/containers/docker/README.md) | series |
 | infrastructure | [Linux](./guide/infrastructure/os/linux/README.md) | series |
 | infrastructure | [Apache Tomcat](./guide/infrastructure/server/tomcat/README.md) | series |
+| languages | [Java](./guide/languages/java/README.md) | series |
 | languages | [Kotlin](./guide/languages/kotlin/README.md) | series |
 | platforms | [Jetpack Compose](./guide/platforms/mobile/JetpackCompose.md) | guide |
 | platforms | [GraphQL](./guide/platforms/web/backend/graphql/README.md) | series |

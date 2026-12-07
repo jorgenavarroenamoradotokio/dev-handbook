@@ -14,6 +14,7 @@ Las versiones siguen [Semantic Versioning](https://semver.org/lang/es/): `MAJOR.
 
 ## [Unreleased]
 
+- Incorporada la [serie de Java](../guide/languages/java/README.md) con siete módulos, ejemplos y una matriz de compatibilidad y migración.
 - Añadida la [serie de Node.js](../guide/platforms/web/backend/nodejs/README.md), con mapa L0–L4, doce módulos, ejemplos ejecutables y una matriz de migración.
 - Migradas las rutas de Redis, Security+ y testing unitario. Maven, Docker y Git pasan a series con índice.
 - Incorporados metadatos por documento y un generador compartido para las tres regiones del README.
