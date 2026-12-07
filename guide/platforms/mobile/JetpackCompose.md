@@ -1,4 +1,16 @@
-> **Estado:** 🟢 Completo
+---
+id: "jetpack-compose"
+title: "Jetpack Compose"
+technology: "jetpack-compose"
+category: "platforms"
+type: "guide"
+versions: []
+content: "in_progress"
+technical_review: "pending"
+validation: "pending"
+freshness: "unknown"
+---
+
 > **Última actualización:** 2026-06
 > **Nivel:** Principiante — se explican los conceptos desde cero
 
@@ -1480,3 +1492,9 @@ Esta sección consolida los errores que la guía original no mencionaba explíci
 9. **Tema sin soporte de modo oscuro** (`isSystemInDarkTheme()` ignorado): defecto de accesibilidad y UX frecuente en apps que solo probaron en modo claro.
 
 10. **No medir la estabilidad de los composables antes de optimizar a ciegas**: usa el reporte del Compose Compiler (`stability` y `skippable` metrics) para encontrar los composables realmente costosos, en vez de adivinar dónde está el cuello de botella.
+
+## Supervivencia del estado
+
+Distingue recomposición, recreación de la actividad y muerte del proceso. Usa estado local recordado para recomposición, un mecanismo de guardado para identificadores pequeños que deban restaurarse y persistencia para los datos de dominio. Comprueba por separado que al recrear la actividad se conserva la selección y que el contenido se puede cargar de nuevo.
+
+[Referencia oficial](https://developer.android.com/develop/ui/compose/state-saving)

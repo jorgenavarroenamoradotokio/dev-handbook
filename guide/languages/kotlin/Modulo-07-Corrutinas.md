@@ -1,4 +1,19 @@
-> **Estado:** 🟢 Completo
+---
+id: "kotlin-07"
+title: "Corrutinas"
+technology: "kotlin"
+category: "languages"
+type: "module"
+module: 7
+versions: []
+content: "in_progress"
+technical_review: "pending"
+validation: "pending"
+freshness: "unknown"
+---
+
+[Índice de la serie](README.md)
+
 > **Última actualización:** 2026-08
 > **Nivel:** Principiante — se explican los conceptos desde cero
 
@@ -249,3 +264,9 @@ Igual que las `Sequence`, un `Flow` es **frío** (*cold*): no produce nada hasta
 - Nunca uses `GlobalScope` en código de producción salvo casos verdaderamente globales y justificados (es prácticamente siempre un antipatrón) — ata cada scope al ciclo de vida real de lo que representa.
 - Trata `runBlocking` como una herramienta de frontera (tests, `fun main`), nunca como parte del código de negocio async — usarlo dentro de código que ya corre en una corrutina bloquea un hilo innecesariamente.
 - Cuando lances varias tareas independientes en paralelo con `async`, llama a todos los `.await()` **después** de haber lanzado todas las tareas (como en el ejemplo 3.3) — llamar a `.await()` inmediatamente tras cada `async` individual serializa el trabajo y elimina el paralelismo.
+
+## Cancelación y recursos
+
+La cancelación es cooperativa. Un bucle de CPU sin puntos de suspensión debe comprobar cancelación en límites razonables. Si una captura amplia recibe una excepción de cancelación, vuelve a propagarla después de la limpieza pertinente. Comprueba que cancelar la operación padre libera el recurso y cancela el trabajo hijo.
+
+[Referencia oficial](https://kotlinlang.org/docs/cancellation-and-timeouts.html)

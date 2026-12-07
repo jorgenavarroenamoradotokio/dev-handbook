@@ -1,4 +1,19 @@
-> **Estado:** 🟢 Completo
+---
+id: "jenkins-03"
+title: "Pipelines as Code"
+technology: "jenkins"
+category: "infrastructure"
+type: "module"
+module: 3
+versions: []
+content: "in_progress"
+technical_review: "pending"
+validation: "pending"
+freshness: "unknown"
+---
+
+[Índice de la serie](README.md)
+
 > **Última actualización:** 2026-06
 > **Nivel:** Principiante — se explican los conceptos desde cero
 

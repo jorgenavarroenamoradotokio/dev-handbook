@@ -5,9 +5,10 @@
 ---
 
 <!-- BADGES:START -->
-[![Guías completadas](https://img.shields.io/badge/Gu%C3%ADas-63-4CAF50?style=flat-square)](./docs/CHANGELOG.md)
-[![Categorías activas](https://img.shields.io/badge/Categor%C3%ADas_activas-7-blue?style=flat-square)](#-índice-de-guías)
-[![Última actualización](https://img.shields.io/badge/%C3%9Altima_actualizaci%C3%B3n-2026%2F08-blue?style=flat-square)](./docs/CHANGELOG.md)
+![Tecnologias](https://img.shields.io/badge/Tecnologias-13-blue)
+![Guias unicas](https://img.shields.io/badge/Guias_unicas-3-blue)
+![Modulos](https://img.shields.io/badge/Modulos-81-blue)
+![Categorias](https://img.shields.io/badge/Categorias-7-blue)
 <!-- BADGES:END -->
 
 ---
@@ -31,7 +32,7 @@ Regla fija para decidir si un tema es **una guía única** o **una serie de mód
 
 | Criterio | Formato | Ejemplo |
 |:---------|:--------|:--------|
-| Tema acotado, una sola superficie de API o herramienta puntual | `<tecnologia>.md` único | `git.md` |
+| Tema acotado, una sola superficie de API o herramienta puntual | `<tecnologia>.md` único | `JUnit.md` |
 | Tema extenso con subsistemas independientes (arquitectura, instalación, seguridad, rendimiento son bloques separados) | Serie `Modulo-XX-Nombre.md` dentro de `/<tecnologia>/` | `tomcat/Modulo-01-Arquitectura.md` |
 
 **Antes de crear una guía nueva, decide explícitamente cuál de las dos aplica.** Si dudas a mitad de la redacción, es señal de que el tema es más grande de lo que pensabas — divide en módulos en lugar de seguir alargando un único archivo.
@@ -41,101 +42,102 @@ Regla fija para decidir si un tema es **una guía única** o **una serie de mód
 ## 🏗️ Estructura del Repositorio
 
 <!-- TREE:START -->
-```
+```text
 guide/
-│
-├── 📁 certifications/
-│   └── 📁 compTIA/
-│       ├── 📄 Modulo-01-Fundamentales-Seguridad.md
-│       ├── 📄 Modulo-02-Tipos-Amenazas.md
-│       ├── 📄 Modulo-03-Criptográfia.md
-│       ├── 📄 Modulo-04-Gestion-Identidades-Accesos.md
-│       ├── 📄 Modulo-05-Arquitectura-Red-Empresarial.md
-│       ├── 📄 Modulo-06-Arquitectura-Nube.md
-│       ├── 📄 Modulo-07-Gestion-Activos-Estrategias-Redundancia.md
-│       ├── 📄 Modulo-08-Gestion-Vulnerabilidades.md
-│       ├── 📄 Modulo-09-Evaluación-Seguridad-Red.md
-│       ├── 📄 Modulo-10-Seguridad-Puntos-Conexión.md
-│       ├── 📄 Modulo-11-Seguirdad-Aplicaciones.md
-│       ├── 📄 Modulo-12-Incidentes-Monitoreo.md
-│       ├── 📄 Modulo-13-Indicadores-Actividad-Maliciosa.md
-│       ├── 📄 Modulo-14-Gobernanza.md
-│       ├── 📄 Modulo-15-Gestion-Riesgos.md
-│       └── 📄 Modulo-16-Proteccion-Datos.md
-│
-├── 📁 data/
-│   └── 📁 database/
-│       └── 📁 cache/
-│           └── 📁 redis/
-│               ├── 📄 Modulo-01-Instalaccion.md
-│               ├── 📄 Modulo-02-Arquitectura.md
-│               ├── 📄 Modulo-03-Datos-Tipo.md
-│               ├── 📄 Modulo-04-Persistencia.md
-│               ├── 📄 Modulo-05-Seguridad-ACL-TLS.md
-│               ├── 📄 Modulo-06-Patrones-Arquitectura.md
-│               ├── 📄 Modulo-07-Alta-Disponibilidad-Escalabilidad.md
-│               ├── 📄 Modulo-08-Optimizacion-Rendimiento.md
-│               ├── 📄 Modulo-09-Observabilidad-Troubleshooting.md
-│               └── 📄 Modulo-10-Testing-Validacion.md
-│
-├── 📁 infrastructure/
-│   ├── 📁 build-tools/
-│   │   └── 📄 Maven.md
-│   ├── 📁 containers/
-│   │   └── 📄 Docker.md
-│   ├── 📁 os/
-│   │   └── 📁 linux/
-│   │       ├── 📄 Modulo-01-Fundamentos-Arquitectura.md
-│   │       ├── 📄 Modulo-02-CLI-Procesamiento-Texto.md
-│   │       ├── 📄 Modulo-03-Administración-Sistema.md
-│   │       ├── 📄 Modulo-04-Almacenamiento-Redes.md
-│   │       └── 📄 Modulo-05-Automatización-Operaciones.md
-│   └── 📁 server/
-│       └── 📁 tomcat/
-│           ├── 📄 Modulo-01-Arquitectura.md
-│           ├── 📄 Modulo-02-Instalacion.md
-│           ├── 📄 Modulo-03-ServerXml.md
-│           ├── 📄 Modulo-04-Conectores.md
-│           ├── 📄 Modulo-05-Web.md
-│           ├── 📄 Modulo-06-Seguirdad.md
-│           ├── 📄 Modulo-07-Pool.md
-│           ├── 📄 Modulo-08-Sesiones-Clustering.md
-│           ├── 📄 Modulo-09-Rendimiento-Monitorizacion.md
-│           └── 📄 Modulo-10-Migracion.md
-│
-├── 📁 languages/
-│   └── 📁 kotlin/
-│       ├── 📄 Modulo-01-Fundamentos-Sintaxis.md
-│       ├── 📄 Modulo-02-Colecciones.md
-│       ├── 📄 Modulo-03-POO.md
-│       ├── 📄 Modulo-04-POO-Avanzada.md
-│       ├── 📄 Modulo-05-Programacion-Funcional.md
-│       ├── 📄 Modulo-06-Excepciones.md
-│       ├── 📄 Modulo-07-Corrutinas.md
-│       └── 📄 Modulo-08-Anotaciones-JVM.md
-│
-├── 📁 platforms/
-│   ├── 📁 mobile/
-│   │   └── 📄 JetpackCompose.md
-│   └── 📁 web/
-│       └── 📁 backend/
-│           └── 📁 graphql/
-│               ├── 📄 Modulo-01-Fundamentos-Arquitectura.md
-│               ├── 📄 Modulo-02-Diseño-Estructuración-Schema.md
-│               ├── 📄 Modulo-03-Resolvers-DataLoader-Problema N+1.md
-│               ├── 📄 Modulo-04-Autenticación-Autorización.md
-│               ├── 📄 Modulo-05-Seguridad.md
-│               ├── 📄 Modulo-06-Testing.md
-│               ├── 📄 Modulo-07-Integracion-Fronted.md
-│               └── 📄 Modulo-08-Arquitecturas-Distribuidas.md
-│
-├── 📁 testing/
-│   └── 📁 unitario/
-│       ├── 📄 JUnit.md
-│       └── 📄 Mockito.md
-│
-└── 📁 version-control/
-    └── 📄 Git.md
+  certifications/comptia/security-plus/Modulo-01-Fundamentales-Seguridad.md
+  certifications/comptia/security-plus/Modulo-02-Tipos-Amenazas.md
+  certifications/comptia/security-plus/Modulo-03-Criptografia.md
+  certifications/comptia/security-plus/Modulo-04-Gestion-Identidades-Accesos.md
+  certifications/comptia/security-plus/Modulo-05-Arquitectura-Red-Empresarial.md
+  certifications/comptia/security-plus/Modulo-06-Arquitectura-Nube.md
+  certifications/comptia/security-plus/Modulo-07-Gestion-Activos-Estrategias-Redundancia.md
+  certifications/comptia/security-plus/Modulo-08-Gestion-Vulnerabilidades.md
+  certifications/comptia/security-plus/Modulo-09-Evaluacion-Seguridad-Red.md
+  certifications/comptia/security-plus/Modulo-10-Seguridad-Puntos-Conexion.md
+  certifications/comptia/security-plus/Modulo-11-Seguridad-Aplicaciones.md
+  certifications/comptia/security-plus/Modulo-12-Incidentes-Monitoreo.md
+  certifications/comptia/security-plus/Modulo-13-Indicadores-Actividad-Maliciosa.md
+  certifications/comptia/security-plus/Modulo-14-Gobernanza.md
+  certifications/comptia/security-plus/Modulo-15-Gestion-Riesgos.md
+  certifications/comptia/security-plus/Modulo-16-Proteccion-Datos.md
+  certifications/comptia/security-plus/README.md
+  data/database/redis/Modulo-01-Instalacion.md
+  data/database/redis/Modulo-02-Arquitectura.md
+  data/database/redis/Modulo-03-Datos-Tipo.md
+  data/database/redis/Modulo-04-Persistencia.md
+  data/database/redis/Modulo-05-Seguridad-ACL-TLS.md
+  data/database/redis/Modulo-06-Patrones-Arquitectura.md
+  data/database/redis/Modulo-07-Alta-Disponibilidad-Escalabilidad.md
+  data/database/redis/Modulo-08-Optimizacion-Rendimiento.md
+  data/database/redis/Modulo-09-Observabilidad-Troubleshooting.md
+  data/database/redis/Modulo-10-Testing-Validacion.md
+  data/database/redis/README.md
+  infrastructure/build-tools/maven/Modulo-01-Ciclo-de-Vida.md
+  infrastructure/build-tools/maven/Modulo-02-Modelo-POM.md
+  infrastructure/build-tools/maven/Modulo-03-Dependencias.md
+  infrastructure/build-tools/maven/Modulo-04-Plugins.md
+  infrastructure/build-tools/maven/Modulo-05-Reactor.md
+  infrastructure/build-tools/maven/Modulo-06-Repositorios.md
+  infrastructure/build-tools/maven/Modulo-07-Perfiles.md
+  infrastructure/build-tools/maven/Modulo-08-Configuracion.md
+  infrastructure/build-tools/maven/README.md
+  infrastructure/ci-cd/jenkins/Modulo-01-Funcamentos-Instalacion.md
+  infrastructure/ci-cd/jenkins/Modulo-02-Arquitectura-Distribuida-y-Agentes.md
+  infrastructure/ci-cd/jenkins/Modulo-03-Pipelines-as-Code.md
+  infrastructure/ci-cd/jenkins/Modulo-04-Seguridad-y-Hardening.md
+  infrastructure/ci-cd/jenkins/Modulo-05-Configuration-as-Code-JCasC.md
+  infrastructure/ci-cd/jenkins/Modulo-06-Observabilidad.md
+  infrastructure/ci-cd/jenkins/Modulo-07-Integraciones-Kubernetes-y-Cloud.md
+  infrastructure/ci-cd/jenkins/Modulo-08-Casos-de-Uso-y-Troubleshooting.md
+  infrastructure/ci-cd/jenkins/README.md
+  infrastructure/containers/docker/Modulo-01-Fundamentos-Arquitectura.md
+  infrastructure/containers/docker/Modulo-02-Imagenes.md
+  infrastructure/containers/docker/Modulo-03-Contenedores-Almacenamiento-Redes.md
+  infrastructure/containers/docker/Modulo-04-Compose-Operacion.md
+  infrastructure/containers/docker/README.md
+  infrastructure/os/linux/Modulo-01-Fundamentos-Arquitectura.md
+  infrastructure/os/linux/Modulo-02-CLI-Procesamiento-Texto.md
+  infrastructure/os/linux/Modulo-03-Administracion-Sistema.md
+  infrastructure/os/linux/Modulo-04-Almacenamiento-Redes.md
+  infrastructure/os/linux/Modulo-05-Automatizacion-Operaciones.md
+  infrastructure/os/linux/README.md
+  infrastructure/server/tomcat/Modulo-01-Arquitectura.md
+  infrastructure/server/tomcat/Modulo-02-Instalacion.md
+  infrastructure/server/tomcat/Modulo-03-ServerXml.md
+  infrastructure/server/tomcat/Modulo-04-Conectores.md
+  infrastructure/server/tomcat/Modulo-05-Web.md
+  infrastructure/server/tomcat/Modulo-06-Seguridad.md
+  infrastructure/server/tomcat/Modulo-07-Pool.md
+  infrastructure/server/tomcat/Modulo-08-Sesiones-Clustering.md
+  infrastructure/server/tomcat/Modulo-09-Rendimiento-Monitorizacion.md
+  infrastructure/server/tomcat/Modulo-10-Migracion.md
+  infrastructure/server/tomcat/README.md
+  languages/kotlin/Modulo-01-Fundamentos-Sintaxis.md
+  languages/kotlin/Modulo-02-Colecciones.md
+  languages/kotlin/Modulo-03-POO.md
+  languages/kotlin/Modulo-04-POO-Avanzada.md
+  languages/kotlin/Modulo-05-Programacion-Funcional.md
+  languages/kotlin/Modulo-06-Excepciones.md
+  languages/kotlin/Modulo-07-Corrutinas.md
+  languages/kotlin/Modulo-08-Anotaciones-JVM.md
+  languages/kotlin/README.md
+  platforms/mobile/JetpackCompose.md
+  platforms/web/backend/graphql/Modulo-01-Fundamentos-Arquitectura.md
+  platforms/web/backend/graphql/Modulo-02-Diseno-Estructuracion-Schema.md
+  platforms/web/backend/graphql/Modulo-03-Resolvers-DataLoader-Problema-N+1.md
+  platforms/web/backend/graphql/Modulo-04-Autenticacion-Autorizacion.md
+  platforms/web/backend/graphql/Modulo-05-Seguridad.md
+  platforms/web/backend/graphql/Modulo-06-Testing.md
+  platforms/web/backend/graphql/Modulo-07-Integracion-Frontend.md
+  platforms/web/backend/graphql/Modulo-08-Arquitecturas-Distribuidas.md
+  platforms/web/backend/graphql/README.md
+  testing/unit/JUnit.md
+  testing/unit/Mockito.md
+  version-control/git/Modulo-01-Modelo-de-Objetos.md
+  version-control/git/Modulo-02-Configuracion-y-Commits.md
+  version-control/git/Modulo-03-Flujos-y-Comandos.md
+  version-control/git/Modulo-04-Conflictos-y-Recuperacion.md
+  version-control/git/README.md
 ```
 <!-- TREE:END -->
 
@@ -143,123 +145,21 @@ guide/
 
 ## 🗺️ Índice de Guías
 <!-- INDEX:START -->
-### Certifications — Comp TIA (`/certifications/compTIA`)
-
-| Modulo | Guia | Estado |
-|:-------|:-----|:------:|
-| 01 | Fundamentales Seguridad | 🟢 Completo |
-| 02 | Tipos Amenazas | 🟢 Completo |
-| 03 | Criptográfia | 🟢 Completo |
-| 04 | Gestion Identidades Accesos | 🟢 Completo |
-| 05 | Arquitectura Red Empresarial | 🟢 Completo |
-| 06 | Arquitectura Nube | 🟢 Completo |
-| 07 | Gestion Activos Estrategias Redundancia | 🟢 Completo |
-| 08 | Gestion Vulnerabilidades | 🟢 Completo |
-| 09 | Evaluación Seguridad Red | 🟢 Completo |
-| 10 | Seguridad Puntos Conexión | 🟢 Completo |
-| 11 | Seguirdad Aplicaciones | 🟢 Completo |
-| 12 | Incidentes Monitoreo | 🟢 Completo |
-| 13 | Indicadores Actividad Maliciosa | 🟢 Completo |
-| 14 | Gobernanza | 🟢 Completo |
-| 15 | Gestion Riesgos | 🟢 Completo |
-| 16 | Proteccion Datos | 🟢 Completo |
-
-### Data — Redis (`/data/database/cache/redis`)
-
-| Modulo | Guia | Estado |
-|:-------|:-----|:------:|
-| 01 | Instalaccion | 🟢 Completo |
-| 02 | Arquitectura | 🟢 Completo |
-| 03 | Datos Tipo | 🟢 Completo |
-| 04 | Persistencia | 🟢 Completo |
-| 05 | Seguridad ACL TLS | 🟢 Completo |
-| 06 | Patrones Arquitectura | 🟢 Completo |
-| 07 | Alta Disponibilidad Escalabilidad | 🟢 Completo |
-| 08 | Optimizacion Rendimiento | 🟢 Completo |
-| 09 | Observabilidad Troubleshooting | 🟢 Completo |
-| 10 | Testing Validacion | 🟢 Completo |
-
-### Infrastructure — Build Tools (`/infrastructure/build-tools`)
-
-| Modulo | Guia | Estado |
-|:-------|:-----|:------:|
-| - | Maven | 🟢 Completo |
-
-### Infrastructure — Containers (`/infrastructure/containers`)
-
-| Modulo | Guia | Estado |
-|:-------|:-----|:------:|
-| - | Docker | 🟢 Completo |
-
-### Infrastructure — Linux (`/infrastructure/os/linux`)
-
-| Modulo | Guia | Estado |
-|:-------|:-----|:------:|
-| 01 | Fundamentos Arquitectura | 🟢 Completo |
-| 02 | CLI Procesamiento Texto | 🟢 Completo |
-| 03 | Administración Sistema | 🟢 Completo |
-| 04 | Almacenamiento Redes | 🟢 Completo |
-| 05 | Automatización Operaciones | 🟢 Completo |
-
-### Infrastructure — Tomcat (`/infrastructure/server/tomcat`)
-
-| Modulo | Guia | Estado |
-|:-------|:-----|:------:|
-| 01 | Arquitectura | 🟢 Completo |
-| 02 | Instalacion | 🟢 Completo |
-| 03 | Server Xml | 🟢 Completo |
-| 04 | Conectores | 🟢 Completo |
-| 05 | Web | 🟢 Completo |
-| 06 | Seguirdad | 🟢 Completo |
-| 07 | Pool | 🟢 Completo |
-| 08 | Sesiones Clustering | 🟢 Completo |
-| 09 | Rendimiento Monitorizacion | 🟢 Completo |
-| 10 | Migracion | 🟢 Completo |
-
-### Languages — Kotlin (`/languages/kotlin`)
-
-| Modulo | Guia | Estado |
-|:-------|:-----|:------:|
-| 01 | Fundamentos Sintaxis | 🟢 Completo |
-| 02 | Colecciones | 🟢 Completo |
-| 03 | POO | 🟢 Completo |
-| 04 | POO Avanzada | 🟢 Completo |
-| 05 | Programacion Funcional | 🟢 Completo |
-| 06 | Excepciones | 🟢 Completo |
-| 07 | Corrutinas | 🟢 Completo |
-| 08 | Anotaciones JVM | 🟢 Completo |
-
-### Platforms — Mobile (`/platforms/mobile`)
-
-| Modulo | Guia | Estado |
-|:-------|:-----|:------:|
-| - | Jetpack Compose | 🟢 Completo |
-
-### Platforms — Graphql (`/platforms/web/backend/graphql`)
-
-| Modulo | Guia | Estado |
-|:-------|:-----|:------:|
-| 01 | Fundamentos Arquitectura | 🟢 Completo |
-| 02 | Diseño Estructuración Schema | 🟢 Completo |
-| 03 | Resolvers Data Loader Problema N+1 | 🟢 Completo |
-| 04 | Autenticación Autorización | 🟢 Completo |
-| 05 | Seguridad | 🟢 Completo |
-| 06 | Testing | 🟢 Completo |
-| 07 | Integracion Fronted | 🟢 Completo |
-| 08 | Arquitecturas Distribuidas | 🟢 Completo |
-
-### Testing — Unitario (`/testing/unitario`)
-
-| Modulo | Guia | Estado |
-|:-------|:-----|:------:|
-| - | Mockito | 🟢 Completo |
-| - | JUnit | 🟢 Completo |
-
-### Version Control (`/version-control`)
-
-| Modulo | Guia | Estado |
-|:-------|:-----|:------:|
-| - | Git | 🟢 Completo |
+| Categoria | Tecnologia | Formato |
+| --- | --- | --- |
+| certifications | [CompTIA Security+](./guide/certifications/comptia/security-plus/README.md) | series |
+| data | [Redis](./guide/data/database/redis/README.md) | series |
+| infrastructure | [Apache Maven](./guide/infrastructure/build-tools/maven/README.md) | series |
+| infrastructure | [Jenkins](./guide/infrastructure/ci-cd/jenkins/README.md) | series |
+| infrastructure | [Docker](./guide/infrastructure/containers/docker/README.md) | series |
+| infrastructure | [Linux](./guide/infrastructure/os/linux/README.md) | series |
+| infrastructure | [Apache Tomcat](./guide/infrastructure/server/tomcat/README.md) | series |
+| languages | [Kotlin](./guide/languages/kotlin/README.md) | series |
+| platforms | [Jetpack Compose](./guide/platforms/mobile/JetpackCompose.md) | guide |
+| platforms | [GraphQL](./guide/platforms/web/backend/graphql/README.md) | series |
+| testing | [JUnit](./guide/testing/unit/JUnit.md) | guide |
+| testing | [Mockito](./guide/testing/unit/Mockito.md) | guide |
+| version-control | [Git](./guide/version-control/git/README.md) | series |
 <!-- INDEX:END -->
 
 ---
@@ -268,7 +168,7 @@ guide/
 
 ```bash
 # Clonar el repositorio
-git clone https://github.com/tu-usuario/dev-handbook.git
+git clone https://github.com/jorgenavarroenamoradotokio/dev-handbook.git
 cd dev-handbook
 
 # Actualizar con los últimos apuntes
@@ -277,60 +177,22 @@ git pull origin main
 
 ---
 
-## ➕ Añadir una Nueva Guía
+## Añadir o revisar una guía
 
-```bash
-# 1. Partir desde main actualizado
-git switch main && git pull origin main
+Consulta el [proceso de contribución](docs/CONTRIBUTING.md) y el
+[contrato de metadatos](docs/standards/documentation.md). Antes de ampliar una
+tecnología, identifica los módulos existentes, las versiones aplicables y las
+pruebas que se pueden repetir.
 
-# 2. Crear rama con prefijo docs/
-git switch -c docs/guide-<tecnologia>
+## Mantenimiento automatizado
 
-# 3. Decidir formato (ver Convención de Modularización arriba):
-#    - Tema acotado  -> cp docs/templates/template-guide.md <categoria>/<tecnologia>.md
-#    - Tema extenso   -> mkdir <categoria>/<tecnologia> && cp docs/templates/template-guide.md <categoria>/<tecnologia>/Modulo-01-Nombre.md
+Ejecuta con PowerShell 7.4 o posterior desde cualquier directorio, ajustando la
+ruta al script si hace falta.
 
-# 4. Desarrollar la guía
-
-# 5. Regenerar badges, estructura e indice de guias
-scripts/Update-ReadmeStats.ps1
-scripts/Update-ReadmeTree.ps1
-scripts/Update-ReadmeStatus.ps1
-
-# 6. Commit con conventional commits
-git add .
-git commit -m "docs(<categoria>): add <tecnologia> guide"
-
-# 7. Mergear y limpiar
-git switch main
-git merge --no-ff docs/guide-<tecnologia>
-git push origin main
-git branch -d docs/guide-<tecnologia>
-```
-
-**¿Dónde va cada tecnología?** → [`docs/CONTRIBUTING.md`](./docs/CONTRIBUTING.md)
-
----
-
-## 🤖 Mantenimiento Automatizado
-
-El contador de guías y categorías, estructura e indices de guias se generan de manera automatica, para ello se usa los scripts definidos en `scripts/` — usa el que corresponda a tu entorno, ambos producen el mismo resultado:
-
-| Entorno | Script | Cuándo usarlo |
-|:--------|:-------|:---------------|
-| Git Bash / WSL / Linux / macOS | `scripts/documento.sh` | Si ya tienes bash disponible |
-| Windows sin bash | `scripts/documento.ps1` | PowerShell nativo, sin dependencias extra |
-
-**Git Bash / WSL / Linux / macOS:**
-```bash
-bash scripts/documento.sh
-```
-
-**PowerShell (Windows nativo):**
 ```powershell
-.\scripts\documento.ps1
+pwsh -NoProfile -File ./scripts/documento.ps1
+pwsh -NoProfile -File ./scripts/documento.ps1 -Check
 ```
-Si PowerShell bloquea la ejecución (política de ejecución por defecto en Windows), ejecuta una vez por sesión:
-```powershell
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-```
+
+Desde Bash, `bash scripts/documento.sh` ejecuta el mismo generador con `pwsh`.
+La opción `-Check` valida sin modificar el README.

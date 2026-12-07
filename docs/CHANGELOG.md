@@ -14,6 +14,9 @@ Las versiones siguen [Semantic Versioning](https://semver.org/lang/es/): `MAJOR.
 
 ## [Unreleased]
 
+- Migradas las rutas de Redis, Security+ y testing unitario. Maven, Docker y Git pasan a series con índice.
+- Incorporados metadatos por documento y un generador compartido para las tres regiones del README.
+
 > Guías planificadas o en progreso.
 
 ### En progreso 🟡

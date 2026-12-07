@@ -1,3 +1,19 @@
+---
+id: "jenkins-04"
+title: "Seguridad y Hardening"
+technology: "jenkins"
+category: "infrastructure"
+type: "module"
+module: 4
+versions: []
+content: "in_progress"
+technical_review: "pending"
+validation: "pending"
+freshness: "unknown"
+---
+
+[Índice de la serie](README.md)
+
 # Jenkins — Módulo 04: Seguridad y Hardening
 
 > **Requisito:** Módulos 01-03 completados. Versión de referencia: Jenkins `2.568.2` LTS · Plugin Role-Based Authorization Strategy `713.v4ff5d5192965` · Plugin Credentials Binding `687.v620b_15b_2d5a_f`.

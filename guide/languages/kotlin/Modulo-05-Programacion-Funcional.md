@@ -1,4 +1,19 @@
-> **Estado:** 🟢 Completo
+---
+id: "kotlin-05"
+title: "Programacion Funcional"
+technology: "kotlin"
+category: "languages"
+type: "module"
+module: 5
+versions: []
+content: "in_progress"
+technical_review: "pending"
+validation: "pending"
+freshness: "unknown"
+---
+
+[Índice de la serie](README.md)
+
 > **Última actualización:** 2026-08
 > **Nivel:** Principiante — se explican los conceptos desde cero
 
