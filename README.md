@@ -5,9 +5,9 @@
 ---
 
 <!-- BADGES:START -->
-![Tecnologias](https://img.shields.io/badge/Tecnologias-13-blue)
+![Tecnologias](https://img.shields.io/badge/Tecnologias-14-blue)
 ![Guias unicas](https://img.shields.io/badge/Guias_unicas-3-blue)
-![Modulos](https://img.shields.io/badge/Modulos-81-blue)
+![Modulos](https://img.shields.io/badge/Modulos-93-blue)
 ![Categorias](https://img.shields.io/badge/Categorias-7-blue)
 <!-- BADGES:END -->
 
@@ -131,6 +131,19 @@ guide/
   platforms/web/backend/graphql/Modulo-07-Integracion-Frontend.md
   platforms/web/backend/graphql/Modulo-08-Arquitecturas-Distribuidas.md
   platforms/web/backend/graphql/README.md
+  platforms/web/backend/nodejs/Modulo-01-Fundamentos-y-CLI.md
+  platforms/web/backend/nodejs/Modulo-02-Runtime-y-Event-Loop.md
+  platforms/web/backend/nodejs/Modulo-03-Modulos-y-Paquetes.md
+  platforms/web/backend/nodejs/Modulo-04-I-O-y-Streams.md
+  platforms/web/backend/nodejs/Modulo-05-HTTP-y-Servicios.md
+  platforms/web/backend/nodejs/Modulo-06-Concurrencia-y-Recursos.md
+  platforms/web/backend/nodejs/Modulo-07-Testing-y-Integracion.md
+  platforms/web/backend/nodejs/Modulo-08-Seguridad.md
+  platforms/web/backend/nodejs/Modulo-09-Observabilidad-y-Rendimiento.md
+  platforms/web/backend/nodejs/Modulo-10-Despliegue-y-Operacion.md
+  platforms/web/backend/nodejs/Modulo-11-Arquitectura-y-Resiliencia.md
+  platforms/web/backend/nodejs/Modulo-12-Versiones-y-Migraciones.md
+  platforms/web/backend/nodejs/README.md
   testing/unit/JUnit.md
   testing/unit/Mockito.md
   version-control/git/Modulo-01-Modelo-de-Objetos.md
@@ -157,6 +170,7 @@ guide/
 | languages | [Kotlin](./guide/languages/kotlin/README.md) | series |
 | platforms | [Jetpack Compose](./guide/platforms/mobile/JetpackCompose.md) | guide |
 | platforms | [GraphQL](./guide/platforms/web/backend/graphql/README.md) | series |
+| platforms | [Node.js](./guide/platforms/web/backend/nodejs/README.md) | series |
 | testing | [JUnit](./guide/testing/unit/JUnit.md) | guide |
 | testing | [Mockito](./guide/testing/unit/Mockito.md) | guide |
 | version-control | [Git](./guide/version-control/git/README.md) | series |
