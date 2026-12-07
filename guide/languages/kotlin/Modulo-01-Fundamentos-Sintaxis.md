@@ -1,4 +1,19 @@
-> **Estado:** 🟢 Completo
+---
+id: "kotlin-01"
+title: "Fundamentos Sintaxis"
+technology: "kotlin"
+category: "languages"
+type: "module"
+module: 1
+versions: ["Kotlin 1.9", "Kotlin 2.0"]
+content: "in_progress"
+technical_review: "pending"
+validation: "pending"
+freshness: "unknown"
+---
+
+[Índice de la serie](README.md)
+
 > **Última actualización:** 2026-08
 > **Nivel:** Principiante — se explican los conceptos desde cero
 
@@ -51,7 +66,7 @@ Esto no es un detalle académico: es la razón por la que existen `IntArray`, `D
 
 ## 3. Implementación Paso a Paso
 
-**Requisitos previos:** Kotlin 1.9+ / 2.0+, JDK 17+ (LTS vigente). Puedes ejecutar todos los ejemplos en el [Kotlin Playground](https://play.kotlinlang.org/) sin instalar nada, o localmente con `kotlinc archivo.kt -include-runtime -d app.jar`.
+**Requisitos previos:** Kotlin 1.9+ / 2.0+, JDK 17 o posterior para este itinerario JVM. Puedes ejecutar todos los ejemplos en el [Kotlin Playground](https://play.kotlinlang.org/) sin instalar nada, o localmente con `kotlinc archivo.kt -include-runtime -d app.jar`.
 
 ### Variables: `val` y `var`
 

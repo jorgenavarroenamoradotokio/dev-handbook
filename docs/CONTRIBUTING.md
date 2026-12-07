@@ -1,6 +1,6 @@
 # Guía de Contribución
 
-Este documento define las convenciones para mantener el repositorio consistente y útil a largo plazo.
+Las rutas de categorías de esta guía son relativas a `guide/`.
 
 ---
 
@@ -13,22 +13,22 @@ Este documento define las convenciones para mantener el repositorio consistente 
 | Frameworks web frontend (Next.js, Remix, SvelteKit) | `platforms/web/frontend/` |
 | Frameworks móvil (React Native, Flutter, Jetpack Compose) | `platforms/mobile/` |
 | Microservicios (gRPC, Temporal, Dapr) | `platforms/microservices/` |
-| Bases de datos relacionales (PostgreSQL, MySQL) | `data/databases/relational/` |
-| Bases de datos NoSQL (MongoDB, DynamoDB) | `data/databases/nosql/` |
-| Caché (Redis, Memcached) | `data/databases/cache/` |
-| Testing (Vitest, Pytest, Playwright, k6, JUnit, Mockito) | `testing/<tipo>/` (ver nota abajo) |
+| Bases de datos relacionales (PostgreSQL, MySQL) | `data/database/relational/` |
+| Bases de datos NoSQL (MongoDB, DynamoDB) | `data/database/nosql/` |
+| Redis | `data/database/redis/` |
+| Testing (Vitest, Pytest, Playwright, k6, JUnit, Mockito) | `testing/unit/` para JUnit y Mockito |
 | Herramientas de build (Maven, Gradle, Bazel) | `infrastructure/build-tools/` |
 | Docker y contenedores | `infrastructure/containers/` |
 | CI/CD (GitHub Actions, GitLab CI, ArgoCD) | `infrastructure/ci-cd/` |
-| Servidores y proxies de red (Nginx, Caddy, HAProxy) | `infrastructure/servers/<nombre>/` |
-| Servidores de aplicaciones (Tomcat, JBoss, Jetty) | `infrastructure/servers/<nombre>/` |
+| Servidores y proxies de red (Nginx, Caddy, HAProxy) | `infrastructure/server/<nombre>/` |
+| Servidores de aplicaciones (Tomcat, JBoss, Jetty) | `infrastructure/server/<nombre>/` |
 | Sistemas operativos (Linux, administración) | `infrastructure/os/<os>/` |
 | Control de versiones, Git workflows | `version-control/` |
-| Shell, CLI tools (bash, zsh, awk, jq) | `tooling/shell/` |
-| Certificaciones (CompTIA, AWS, CKA, Terraform) | `certifications/<proveedor>/` |
+| Shell, CLI tools (bash, zsh, awk, jq) | `infrastructure/os/` |
+| Certificaciones (CompTIA, AWS, CKA, Terraform) | `certifications/<proveedor>/<certificacion>/` |
 
 
-Si una tecnología no encaja claramente, abre un issue o crea la carpeta con un `README.md` que explique el criterio.
+Si una tecnología no encaja en las categorías existentes, documenta el criterio de clasificación y presenta el cambio estructural para aprobación.
 
 ---
 
@@ -37,7 +37,7 @@ Si una tecnología no encaja claramente, abre un issue o crea la carpeta con un 
 Algunas tecnologías con mucho contenido se dividen en **módulos numerados** dentro de su carpeta:
 
 ```
-infrastructure/servers/tomcat/
+guide/infrastructure/server/tomcat/
 ├── Modulo-01-Arquitectura.md
 ├── Modulo-02-Instalacion.md
 └── ...
@@ -48,57 +48,20 @@ infrastructure/os/linux/
 └── ...
 ```
 
-**Criterio:** usar módulos cuando la guía supera ~500 líneas o cubre dominios claramente separables (instalación, seguridad, rendimiento, etc.). En ese caso, crear una carpeta con el nombre de la tecnología y numerar los ficheros con prefijo `Modulo-NN-`.
+**Criterio:** usar módulos cuando la tecnología cubre dominios claramente separables (instalación, seguridad, rendimiento, etc.). En ese caso, crear una carpeta con el nombre de la tecnología y numerar los ficheros con prefijo `Modulo-NN-`.
 
 ---
 
 ## Proceso para añadir una guía
 
-```bash
-# 1. Partir siempre desde main actualizado
-git switch main && git pull origin main
+1. Trabaja en una rama de documentación creada desde la base acordada.
+2. Comprueba si ya existe un documento canónico para el concepto. Define el alcance, las versiones y los criterios de aceptación.
+3. Copia la [plantilla](templates/template-guide.md) a la ruta de destino. Para un módulo, ajusta `type` a `module`, añade `module` y enlázalo desde el índice de la serie.
+4. Redacta y contrasta las afirmaciones técnicas con fuentes primarias. Distingue los ejemplos ejecutados de los pendientes.
+5. Regenera el README con `pwsh -NoProfile -File ./scripts/documento.ps1` y ejecuta el mismo comando con `-Check`.
+6. Registra el cambio en `[Unreleased]` del [CHANGELOG](CHANGELOG.md). Revisa el diff y prepara un commit local mediante Conventional Commits cuando esté autorizado.
+7. Integra mediante el flujo de revisión acordado y con autorización para publicar o fusionar.
 
-# 2. Crear rama con prefijo docs/
-git switch -c docs/guide-<tecnologia>
-# Ejemplos:
-# docs/guide-postgresql
-# docs/guide-nginx
-# docs/guide-linux
-# docs/guide-tomcat
-
-# 3. Copiar la plantilla estándar
-cp docs/templates/template-guide.md <categoria>/<Tecnologia>.md
-# Para guías modulares:
-# cp docs/templates/template-guide.md infrastructure/servers/tomcat/Modulo-01-Arquitectura.md
-
-# 4. Desarrollar la guía (ver estándares de calidad abajo)
-
-# 5. Actualizar el README.md principal
-#    - Añadir fila en la tabla de la categoría correspondiente
-#    - Actualizar el contador en "Estado del Repositorio"
-
-# 6. Actualizar docs/CHANGELOG.md
-#    - Añadir entrada en la sección [Unreleased], o si se publica directamente:
-#    - Incrementar el MINOR sobre la ÚLTIMA versión ya publicada en el fichero
-#      (nunca reutilizar un número de versión, aunque el cambio parezca menor)
-#    - Antes de commitear, comprobar que el número elegido no existe ya como
-#      cabecera `## [X.Y.Z]` en el CHANGELOG
-
-# 7. Commit
-git add .
-git commit -m "docs(<categoria>): add <tecnologia> guide"
-# Ejemplos:
-# docs(data): add postgresql guide
-# docs(infrastructure): add nginx guide
-# docs(infrastructure): add linux os guide
-# docs(version-control): add git guide
-
-# 8. Merge a main
-git switch main
-git merge --no-ff docs/guide-<tecnologia>
-git push origin main
-git branch -d docs/guide-<tecnologia>
-```
 
 ---
 
@@ -117,10 +80,9 @@ docs(<scope>): <descripción en imperativo>
 
 ### Nombres de archivo
 
-- Siempre en **PascalKebab** para guías únicas: `Docker-Compose.md`, `React-Native.md`, `Git.md`, `JUnit.md`, `Maven.md`
+- Siempre en **PascalKebab** para guías únicas: `React-Native.md`, `JUnit.md`, `Mockito.md`
 - Para guías modulares: prefijo `Modulo-NN-` en **PascalKebab**: `Modulo-01-Arquitectura.md`
 - Sin espacios, sin caracteres especiales
-- Ficheros existentes que no cumplan esta convención (`git.md`, `mockito.md`, `Docker.md`, `JetpackCompose.md`, `maven.md`) deben renombrarse la próxima vez que se toquen; no crear ficheros nuevos con el patrón antiguo.
 
 ### Diagramas
 
@@ -140,24 +102,14 @@ Cuando existan opciones, configuraciones o versiones, organizarlas siempre en ta
 
 ### Estado de una guía
 
-Añadir al inicio de cada fichero `.md`:
-
-```markdown
-> **Estado:** 🟢 Completo | 🟡 En progreso | 🔴 Borrador
-> **Última actualización:** YYYY-MM
-```
-
----
+Usa los cuatro campos del [contrato de metadatos](standards/documentation.md).
+Registra evidencias antes de marcar una revisión o validación como realizada.
 
 ## Niveles de profundidad
 
-Cada guía debe aspirar al nivel **Completo**:
-
-| Nivel | Descripción |
-|:------|:------------|
-| `Básico` | Instalación, comandos principales, ejemplo mínimo |
-| `Intermedio` | Configuración real, patrones de uso, integración con otras herramientas |
-| `Completo` | Arquitectura interna, producción, seguridad, rendimiento, antipatrones, troubleshooting |
+Aplica los [niveles L0–L4 de AGENTS.md](../AGENTS.md#42-niveles-de-conocimiento)
+según los objetivos de cada módulo. El nivel expresa profundidad pedagógica.
+El estado editorial y la evidencia técnica se registran en los metadatos.
 
 ---
 
@@ -178,3 +130,6 @@ Cada guía debe aspirar al nivel **Completo**:
 - Código sin comentarios ni contexto
 - Capturas de pantalla como sustituto de comandos escritos
 - Información sin fuente cuando sea opinable
+## Validación antes de integrar
+
+Consulta el [contrato de metadatos](standards/documentation.md). Ejecuta el generador y su modo de comprobación. Registra por separado qué afirmaciones se contrastaron, qué ejemplos se ejecutaron y qué compatibilidades siguen pendientes.

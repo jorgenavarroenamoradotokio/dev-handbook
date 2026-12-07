@@ -1,3 +1,19 @@
+---
+id: "jenkins-06"
+title: "Observabilidad"
+technology: "jenkins"
+category: "infrastructure"
+type: "module"
+module: 6
+versions: []
+content: "in_progress"
+technical_review: "pending"
+validation: "pending"
+freshness: "unknown"
+---
+
+[Índice de la serie](README.md)
+
 # Jenkins — Módulo 06: Observabilidad
 
 > **Requisito:** Módulos 01-05 completados. Versión de referencia: Jenkins `2.568.2` LTS · Plugin Prometheus Metrics `latest verificado contra el update center antes de fijar versión` · Plugin Audit Trail y JobConfigHistory (verificar última versión estable antes de producción).

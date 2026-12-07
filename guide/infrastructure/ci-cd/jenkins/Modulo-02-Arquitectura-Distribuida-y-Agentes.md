@@ -1,3 +1,19 @@
+---
+id: "jenkins-02"
+title: "Arquitectura Distribuida y Agentes"
+technology: "jenkins"
+category: "infrastructure"
+type: "module"
+module: 2
+versions: []
+content: "in_progress"
+technical_review: "pending"
+validation: "pending"
+freshness: "unknown"
+---
+
+[Índice de la serie](README.md)
+
 # Jenkins — Módulo 02: Arquitectura Distribuida y Agentes
 
 > **Requisito:** Módulo 01 completado (controller desplegado con JCasC habilitado). Versión de referencia: Jenkins `2.568.2` LTS · Plugin Kubernetes `4437.v3a_18554d3f32` (verificado contra updates.jenkins.io, julio 2026).

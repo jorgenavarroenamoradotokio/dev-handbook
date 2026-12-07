@@ -1,4 +1,19 @@
-> **Estado:** 🟢 Completo
+---
+id: "graphql-06"
+title: "Testing"
+technology: "graphql"
+category: "platforms"
+type: "module"
+module: 6
+versions: []
+content: "in_progress"
+technical_review: "pending"
+validation: "pending"
+freshness: "unknown"
+---
+
+[Índice de la serie](README.md)
+
 > **Última actualización:** 2026-08
 > **Nivel:** Principiante — se explican los conceptos desde cero
 
@@ -172,3 +187,9 @@ test('usuario autenticado puede crear un post desde la UI', async ({ page }) => 
 | Tests de integración fallan aleatoriamente | Comparten estado de base de datos entre tests sin aislamiento | Transacción por test con rollback, o contenedor efímero |
 | Mock de DataLoader oculta bugs reales de batching | El mock no respeta el mismo contrato de orden que el loader real (Módulo 03, 3.1) | El fixture de test debe implementar el mismo `.map(key => ...)` que producción |
 | `executeOperation` "pasa" pero producción falla | Context de test no replica middlewares reales (ej. `graphql-shield` no aplicado) | Envolver el schema con el mismo `applyMiddleware(schema, permissions)` en tests de integración |
+
+## Comprobar respuestas parciales
+
+Construye un caso donde falle un resolver de un campo nullable y sobreviva un campo hermano. Aserta la forma de `data`, la ubicación en `errors[].path` y el límite de propagación cuando el campo sea non-null. El contrato de error es parte del esquema que consume el cliente.
+
+[Referencia oficial](https://spec.graphql.org/)

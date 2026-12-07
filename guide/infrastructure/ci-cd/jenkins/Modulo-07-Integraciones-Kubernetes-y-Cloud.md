@@ -1,3 +1,19 @@
+---
+id: "jenkins-07"
+title: "Integraciones Kubernetes y Cloud"
+technology: "jenkins"
+category: "infrastructure"
+type: "module"
+module: 7
+versions: []
+content: "in_progress"
+technical_review: "pending"
+validation: "pending"
+freshness: "unknown"
+---
+
+[Índice de la serie](README.md)
+
 # Jenkins — Módulo 07: Integraciones Kubernetes y Cloud
 
 > **Requisito:** Módulos 01-06 completados. Versión de referencia: Jenkins `2.568.2` LTS · Plugin Kubernetes `4437.v3a_18554d3f32` (verificado). Los plugins de cloud (Amazon EC2, Azure VM Agents, Google Compute Engine) cambian de versión frecuentemente — **verifica siempre la versión exacta contra `updates.jenkins.io` antes de fijarla en `plugins.txt`**; no repito aquí números que no verifiqué en vivo.

@@ -1,4 +1,19 @@
-> **Estado:** 🟢 Completo
+---
+id: "tomcat-01"
+title: "Arquitectura"
+technology: "tomcat"
+category: "infrastructure"
+type: "module"
+module: 1
+versions: []
+content: "in_progress"
+technical_review: "pending"
+validation: "pending"
+freshness: "unknown"
+---
+
+[Índice de la serie](README.md)
+
 > **Última actualización:** 2026-05
 > **Nivel:** Principiante — se explican los conceptos desde cero
 

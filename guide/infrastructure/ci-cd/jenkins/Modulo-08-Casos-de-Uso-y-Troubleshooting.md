@@ -1,3 +1,19 @@
+---
+id: "jenkins-08"
+title: "Casos de Uso y Troubleshooting"
+technology: "jenkins"
+category: "infrastructure"
+type: "module"
+module: 8
+versions: []
+content: "in_progress"
+technical_review: "pending"
+validation: "pending"
+freshness: "unknown"
+---
+
+[Índice de la serie](README.md)
+
 # Jenkins — Módulo 08: Casos de Uso y Troubleshooting
 
 > **Requisito:** Módulos 01-07 completados. Este módulo cierra el set: aplica todo lo anterior a tres arquitecturas reales distintas y consolida el troubleshooting de toda la guía en una única referencia.
@@ -104,3 +120,9 @@ pipeline {
 
 ---
 **Guía completa.** Esto cierra el set de 8 módulos de Jenkins (`infrastructure/ci-cd/jenkins/`). Pendiente de integración al repo: actualizar `README.md` del módulo (ver archivo adjunto), índice general del repo y `scripts/update-stats.ps1`.
+
+## Medir la espera de un agente
+
+Distingue el tiempo en cola del tiempo ejecutando etapas. Ante una espera prolongada, comprueba la etiqueta solicitada, la disponibilidad de ejecutores y la capacidad del aprovisionador antes de ajustar concurrencia. Una espera de capacidad y un fallo del proceso requieren respuestas distintas.
+
+[Referencia oficial](https://www.jenkins.io/doc/book/managing/nodes/)

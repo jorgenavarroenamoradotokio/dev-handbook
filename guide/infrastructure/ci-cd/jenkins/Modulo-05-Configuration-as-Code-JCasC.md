@@ -1,3 +1,19 @@
+---
+id: "jenkins-05"
+title: "Configuration as Code JCasC"
+technology: "jenkins"
+category: "infrastructure"
+type: "module"
+module: 5
+versions: []
+content: "in_progress"
+technical_review: "pending"
+validation: "pending"
+freshness: "unknown"
+---
+
+[Índice de la serie](README.md)
+
 # Jenkins — Módulo 05: Configuration as Code (JCasC)
 
 > **Requisito:** Módulos 01-04 completados (ya venís usando fragmentos de `casc.yaml` desde el Módulo 01). Versión de referencia: Jenkins `2.568.2` LTS · Plugin Configuration as Code `1930.v031b_79647a_1e`.

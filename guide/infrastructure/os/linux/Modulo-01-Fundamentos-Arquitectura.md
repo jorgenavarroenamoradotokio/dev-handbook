@@ -1,4 +1,19 @@
-> **Estado:** 🟢 Completo
+---
+id: "linux-01"
+title: "Fundamentos Arquitectura"
+technology: "linux"
+category: "infrastructure"
+type: "module"
+module: 1
+versions: []
+content: "in_progress"
+technical_review: "pending"
+validation: "pending"
+freshness: "unknown"
+---
+
+[Índice de la serie](README.md)
+
 > **Última actualización:** 2026-06
 > **Nivel:** Principiante — se explican los conceptos desde cero
 

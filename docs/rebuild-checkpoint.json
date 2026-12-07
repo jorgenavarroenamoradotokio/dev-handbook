@@ -1,0 +1,204 @@
+{
+  "base": "72932774c6eac1106fd124931aa0070730355437",
+  "branch": "refactor/dev-handbook-rebuild",
+  "approved": true,
+  "moves": {
+    "guide/testing/unitario/JUnit.md": "guide/testing/unit/JUnit.md",
+    "guide/testing/unitario/Mockito.md": "guide/testing/unit/Mockito.md",
+    "guide/platforms/web/backend/graphql/Modulo-02-Diseño-Estructuración-Schema.md": "guide/platforms/web/backend/graphql/Modulo-02-Diseno-Estructuracion-Schema.md",
+    "guide/platforms/web/backend/graphql/Modulo-03-Resolvers-DataLoader-Problema N+1.md": "guide/platforms/web/backend/graphql/Modulo-03-Resolvers-DataLoader-Problema-N+1.md",
+    "guide/platforms/web/backend/graphql/Modulo-04-Autenticación-Autorización.md": "guide/platforms/web/backend/graphql/Modulo-04-Autenticacion-Autorizacion.md",
+    "guide/platforms/web/backend/graphql/Modulo-07-Integracion-Fronted.md": "guide/platforms/web/backend/graphql/Modulo-07-Integracion-Frontend.md",
+    "guide/infrastructure/server/tomcat/Modulo-06-Seguirdad.md": "guide/infrastructure/server/tomcat/Modulo-06-Seguridad.md",
+    "guide/infrastructure/os/linux/Modulo-03-Administración-Sistema.md": "guide/infrastructure/os/linux/Modulo-03-Administracion-Sistema.md",
+    "guide/infrastructure/os/linux/Modulo-05-Automatización-Operaciones.md": "guide/infrastructure/os/linux/Modulo-05-Automatizacion-Operaciones.md",
+    "guide/infrastructure/ci-cd/jenkins/Modulo-01-Funcamentos-Instalaccion.md": "guide/infrastructure/ci-cd/jenkins/Modulo-01-Funcamentos-Instalacion.md",
+    "guide/data/database/cache/redis/Modulo-01-Instalaccion.md": "guide/data/database/redis/Modulo-01-Instalacion.md",
+    "guide/data/database/cache/redis/Modulo-02-Arquitectura.md": "guide/data/database/redis/Modulo-02-Arquitectura.md",
+    "guide/data/database/cache/redis/Modulo-03-Datos-Tipo.md": "guide/data/database/redis/Modulo-03-Datos-Tipo.md",
+    "guide/data/database/cache/redis/Modulo-04-Persistencia.md": "guide/data/database/redis/Modulo-04-Persistencia.md",
+    "guide/data/database/cache/redis/Modulo-05-Seguridad-ACL-TLS.md": "guide/data/database/redis/Modulo-05-Seguridad-ACL-TLS.md",
+    "guide/data/database/cache/redis/Modulo-06-Patrones-Arquitectura.md": "guide/data/database/redis/Modulo-06-Patrones-Arquitectura.md",
+    "guide/data/database/cache/redis/Modulo-07-Alta-Disponibilidad-Escalabilidad.md": "guide/data/database/redis/Modulo-07-Alta-Disponibilidad-Escalabilidad.md",
+    "guide/data/database/cache/redis/Modulo-08-Optimizacion-Rendimiento.md": "guide/data/database/redis/Modulo-08-Optimizacion-Rendimiento.md",
+    "guide/data/database/cache/redis/Modulo-09-Observabilidad-Troubleshooting.md": "guide/data/database/redis/Modulo-09-Observabilidad-Troubleshooting.md",
+    "guide/data/database/cache/redis/Modulo-10-Testing-Validacion.md": "guide/data/database/redis/Modulo-10-Testing-Validacion.md",
+    "guide/certifications/compTIA/Modulo-01-Fundamentales-Seguridad.md": "guide/certifications/comptia/security-plus/Modulo-01-Fundamentales-Seguridad.md",
+    "guide/certifications/compTIA/Modulo-02-Tipos-Amenazas.md": "guide/certifications/comptia/security-plus/Modulo-02-Tipos-Amenazas.md",
+    "guide/certifications/compTIA/Modulo-03-Criptográfia.md": "guide/certifications/comptia/security-plus/Modulo-03-Criptografia.md",
+    "guide/certifications/compTIA/Modulo-04-Gestion-Identidades-Accesos.md": "guide/certifications/comptia/security-plus/Modulo-04-Gestion-Identidades-Accesos.md",
+    "guide/certifications/compTIA/Modulo-05-Arquitectura-Red-Empresarial.md": "guide/certifications/comptia/security-plus/Modulo-05-Arquitectura-Red-Empresarial.md",
+    "guide/certifications/compTIA/Modulo-06-Arquitectura-Nube.md": "guide/certifications/comptia/security-plus/Modulo-06-Arquitectura-Nube.md",
+    "guide/certifications/compTIA/Modulo-07-Gestion-Activos-Estrategias-Redundancia.md": "guide/certifications/comptia/security-plus/Modulo-07-Gestion-Activos-Estrategias-Redundancia.md",
+    "guide/certifications/compTIA/Modulo-08-Gestion-Vulnerabilidades.md": "guide/certifications/comptia/security-plus/Modulo-08-Gestion-Vulnerabilidades.md",
+    "guide/certifications/compTIA/Modulo-09-Evaluación-Seguridad-Red.md": "guide/certifications/comptia/security-plus/Modulo-09-Evaluacion-Seguridad-Red.md",
+    "guide/certifications/compTIA/Modulo-10-Seguridad-Puntos-Conexión.md": "guide/certifications/comptia/security-plus/Modulo-10-Seguridad-Puntos-Conexion.md",
+    "guide/certifications/compTIA/Modulo-11-Seguirdad-Aplicaciones.md": "guide/certifications/comptia/security-plus/Modulo-11-Seguridad-Aplicaciones.md",
+    "guide/certifications/compTIA/Modulo-12-Incidentes-Monitoreo.md": "guide/certifications/comptia/security-plus/Modulo-12-Incidentes-Monitoreo.md",
+    "guide/certifications/compTIA/Modulo-13-Indicadores-Actividad-Maliciosa.md": "guide/certifications/comptia/security-plus/Modulo-13-Indicadores-Actividad-Maliciosa.md",
+    "guide/certifications/compTIA/Modulo-14-Gobernanza.md": "guide/certifications/comptia/security-plus/Modulo-14-Gobernanza.md",
+    "guide/certifications/compTIA/Modulo-15-Gestion-Riesgos.md": "guide/certifications/comptia/security-plus/Modulo-15-Gestion-Riesgos.md",
+    "guide/certifications/compTIA/Modulo-16-Proteccion-Datos.md": "guide/certifications/comptia/security-plus/Modulo-16-Proteccion-Datos.md",
+    "docs/promts/continuous-improvement.md": "docs/prompts/continuous-improvement.md",
+    "docs/promts/create-technology.md": "docs/prompts/create-technology.md",
+    "docs/promts/import-documents.md": "docs/prompts/import-documents.md",
+    "docs/promts/improve-technology.md": "docs/prompts/improve-technology.md",
+    "docs/promts/rebuild-repository.md": "docs/prompts/rebuild-repository.md",
+    "guide/infrastructure/build-tools/Maven.md": "guide/infrastructure/build-tools/maven/README.md",
+    "guide/infrastructure/containers/Docker.md": "guide/infrastructure/containers/docker/README.md",
+    "guide/version-control/Git.md": "guide/version-control/git/README.md"
+  },
+  "splits": {
+    "guide/infrastructure/build-tools/Maven.md": [
+      "maven",
+      [
+        98,
+        319,
+        587,
+        742,
+        988,
+        1182,
+        1323,
+        1474
+      ],
+      [
+        "Ciclo-de-Vida",
+        "Modelo-POM",
+        "Dependencias",
+        "Plugins",
+        "Reactor",
+        "Repositorios",
+        "Perfiles",
+        "Configuracion"
+      ]
+    ],
+    "guide/infrastructure/containers/Docker.md": [
+      "docker",
+      [
+        82,
+        315,
+        558,
+        965
+      ],
+      [
+        "Fundamentos-Arquitectura",
+        "Imagenes",
+        "Contenedores-Almacenamiento-Redes",
+        "Compose-Operacion"
+      ]
+    ],
+    "guide/version-control/Git.md": [
+      "git",
+      [
+        45,
+        249,
+        433,
+        984
+      ],
+      [
+        "Modelo-de-Objetos",
+        "Configuracion-y-Commits",
+        "Flujos-y-Comandos",
+        "Conflictos-y-Recuperacion"
+      ]
+    ]
+  },
+  "next": "Continuar con la revisión técnica por lotes, registrar la rúbrica y ejecutar ejemplos en los entornos correspondientes.",
+  "phases": {
+    "1": "Inventario estructural completado; auditoría semántica y rúbrica todavía parciales.",
+    "2": "Arquitectura aprobada explícitamente por el usuario.",
+    "3": "Contrato y plantilla inicial aplicados; fechas de revisión y evidencia práctica pendientes por documento.",
+    "4": "Migración aplicada al árbol de trabajo. Se comprobaron destinos y conservación del cuerpo de las tres guías divididas.",
+    "5": "Mejoras focalizadas en los 13 temas. Revisión exhaustiva, contenido ausente y cobertura por versión pendientes.",
+    "6": "Generador compartido probado localmente en PowerShell y Bash.",
+    "7": "Workflow añadido; ejecución remota pendiente.",
+    "8": "Validaciones locales parciales. Pendientes anclas, enlaces externos, Mermaid y ejemplos restantes.",
+    "9": "Proceso de contribución actualizado y cinco prompts trasladados a la ruta canónica; ajustes de contenido especializados pendientes.",
+    "10": "Informe de avance; Definition of Done global pendiente."
+  },
+  "coverage_map": {
+    "security-plus": {
+      "documents": 16,
+      "present": "amenazas, criptografía, IAM, arquitectura, operación y gobernanza",
+      "pending": "mapear módulos a objetivos oficiales de SY0-701 y contrastar afirmaciones de examen"
+    },
+    "redis": {
+      "documents": 10,
+      "present": "instalación, datos, persistencia, ACL/TLS, HA, rendimiento y testing",
+      "pending": "validar recuperación, pérdida de datos y compatibilidad por versión"
+    },
+    "jenkins": {
+      "documents": 8,
+      "present": "agentes, pipelines, hardening, JCasC, observabilidad, cloud y diagnóstico",
+      "pending": "probar pipeline de ejemplo con JDK y plugins identificados"
+    },
+    "linux": {
+      "documents": 5,
+      "present": "arquitectura, CLI, sistema, red, almacenamiento y operación",
+      "pending": "contrastar comandos y opciones por distribución y versión de systemd"
+    },
+    "tomcat": {
+      "documents": 10,
+      "present": "configuración, conectores, despliegue, JNDI, clustering, rendimiento y migración",
+      "pending": "validar versiones Java y Servlet, opciones y migración de un WAR de prueba"
+    },
+    "kotlin": {
+      "documents": 8,
+      "present": "tipos, colecciones, POO, funciones, excepciones, corrutinas e interoperabilidad",
+      "pending": "compilar ejemplos y delimitar versiones del compilador y kotlinx.coroutines"
+    },
+    "graphql": {
+      "documents": 8,
+      "present": "esquema, ejecución, DataLoader, autorización, testing e integración",
+      "pending": "probar errores parciales y resolución por implementación y versión"
+    },
+    "maven": {
+      "documents": 8,
+      "present": "ciclo de vida, POM, dependencias, plugins, reactor y repositorios",
+      "pending": "reproducir builds con versiones explícitas y revisar diferencias Maven 3/4"
+    },
+    "docker": {
+      "documents": 4,
+      "present": "motor, imágenes, contenedores, red, volúmenes y Compose",
+      "pending": "probar configuración, restauración y límites en un motor disponible"
+    },
+    "git": {
+      "documents": 4,
+      "present": "objetos, índice, configuración, colaboración, recuperación y conflictos",
+      "pending": "validar recetas por versión y auditar comandos con efectos destructivos"
+    },
+    "jetpack-compose": {
+      "documents": 1,
+      "present": "UI declarativa, estado, efectos y componentes",
+      "pending": "comprobar versiones de BOM y restauración en pruebas de UI"
+    },
+    "junit": {
+      "documents": 1,
+      "present": "JUnit 5, ciclo, parametrización y aserciones",
+      "pending": "ejecutar ejemplos y verificar compatibilidad con Java y Surefire"
+    },
+    "mockito": {
+      "documents": 1,
+      "present": "Mockito 5, dobles, stubbing y verificaciones",
+      "pending": "ejecutar integración con Jupiter y comprobar requisitos de instrumentación"
+    }
+  },
+  "validations": [
+    "94 documentos bajo guide",
+    "44 destinos de migración presentes",
+    "16 módulos extraídos con cuerpos comparados con HEAD inicial",
+    "enlaces Markdown relativos simples sin destinos ausentes",
+    "regeneración PowerShell idempotente y -Check sin escritura",
+    "validación de rutas con espacios, numeración y módulo sin enlace",
+    "recuperación por reflog probada en repositorio temporal",
+    "git diff --check",
+    "Bash: comprobación de sintaxis y ejecución de -Check correctas fuera del sandbox",
+    "barrido heurístico de anclas internas de guía sin faltantes detectados"
+  ],
+  "constraints": [
+    "No push ni merge a main",
+    "No se cambió HEAD",
+    "git mv falló por acceso denegado a .git/index.lock",
+    "Git Bash requirió ejecución fuera del sandbox de Windows."
+  ]
+}

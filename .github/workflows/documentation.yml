@@ -1,0 +1,30 @@
+name: Documentation checks
+
+on:
+  pull_request:
+    paths:
+      - 'guide/**'
+      - 'docs/**'
+      - 'scripts/**'
+      - 'README.md'
+      - '.gitattributes'
+      - '.github/workflows/documentation.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: docs-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate metadata and generated README
+        run: bash scripts/documento.sh -Check

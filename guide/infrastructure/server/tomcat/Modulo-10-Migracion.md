@@ -1,4 +1,19 @@
-> **Estado:** 🟢 Completo
+---
+id: "tomcat-10"
+title: "Migracion"
+technology: "tomcat"
+category: "infrastructure"
+type: "module"
+module: 10
+versions: []
+content: "in_progress"
+technical_review: "pending"
+validation: "pending"
+freshness: "unknown"
+---
+
+[Índice de la serie](README.md)
+
 > **Última actualización:** 2026-05
 > **Nivel:** Principiante — se explican los conceptos desde cero
 
@@ -1581,3 +1596,9 @@ Salida
 
 exit code 0
 Listo
+
+## Criterio de aceptación para una migración
+
+Prueba el WAR con la versión de Java y las dependencias del destino. Incluye arranque, sesión, conectividad JNDI y cierre ordenado. Registra el artefacto, la configuración y los resultados de la matriz. Conserva los artefactos y la configuración previos y comprueba la compatibilidad de los datos antes de planificar el rollback.
+
+[Referencia oficial](https://tomcat.apache.org/whichversion.html)
