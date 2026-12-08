@@ -30,6 +30,8 @@ freshness: "unknown"
 
 Evita reintentos de operaciones mutables sin clave idempotente. Trata el timeout como resultado desconocido. Una consulta posterior o un endpoint idempotente puede resolverlo sin duplicar la reserva. Configura conexión, adquisición, lectura y deadline global en el cliente subyacente según su API.
 
+Para el log distribuido, las garantías de entrega y la operación del broker, consulta la [serie de Apache Kafka](../../../../data/kafka/README.md).
+
 ## Outbox y consumo repetible
 
 ```mermaid
