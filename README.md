@@ -5,9 +5,9 @@
 ---
 
 <!-- BADGES:START -->
-![Tecnologias](https://img.shields.io/badge/Tecnologias-18-blue)
+![Tecnologias](https://img.shields.io/badge/Tecnologias-19-blue)
 ![Guias unicas](https://img.shields.io/badge/Guias_unicas-3-blue)
-![Modulos](https://img.shields.io/badge/Modulos-130-blue)
+![Modulos](https://img.shields.io/badge/Modulos-142-blue)
 ![Categorias](https://img.shields.io/badge/Categorias-7-blue)
 <!-- BADGES:END -->
 
@@ -185,6 +185,19 @@ guide/
   platforms/web/backend/nodejs/Modulo-11-Arquitectura-y-Resiliencia.md
   platforms/web/backend/nodejs/Modulo-12-Versiones-y-Migraciones.md
   platforms/web/backend/nodejs/README.md
+  platforms/web/backend/spring/Modulo-01-Fundamentos.md
+  platforms/web/backend/spring/Modulo-02-Contenedor-y-AOP.md
+  platforms/web/backend/spring/Modulo-03-Spring-Boot.md
+  platforms/web/backend/spring/Modulo-04-MVC-y-Contratos-HTTP.md
+  platforms/web/backend/spring/Modulo-05-WebFlux-y-Concurrencia.md
+  platforms/web/backend/spring/Modulo-06-Datos-y-Transacciones.md
+  platforms/web/backend/spring/Modulo-07-Seguridad.md
+  platforms/web/backend/spring/Modulo-08-Testing.md
+  platforms/web/backend/spring/Modulo-09-Integraciones-y-Mensajeria.md
+  platforms/web/backend/spring/Modulo-10-Operacion-y-Rendimiento.md
+  platforms/web/backend/spring/Modulo-11-Arquitectura-y-Resiliencia.md
+  platforms/web/backend/spring/Modulo-12-Versiones-y-Migraciones.md
+  platforms/web/backend/spring/README.md
   testing/unit/JUnit.md
   testing/unit/Mockito.md
   version-control/git/Modulo-01-Modelo-de-Objetos.md
@@ -216,6 +229,7 @@ guide/
 | platforms | [FastAPI](./guide/platforms/web/backend/fastapi/README.md) | series |
 | platforms | [GraphQL](./guide/platforms/web/backend/graphql/README.md) | series |
 | platforms | [Node.js](./guide/platforms/web/backend/nodejs/README.md) | series |
+| platforms | [Spring](./guide/platforms/web/backend/spring/README.md) | series |
 | testing | [JUnit](./guide/testing/unit/JUnit.md) | guide |
 | testing | [Mockito](./guide/testing/unit/Mockito.md) | guide |
 | version-control | [Git](./guide/version-control/git/README.md) | series |
