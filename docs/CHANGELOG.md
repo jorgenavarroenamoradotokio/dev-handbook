@@ -14,6 +14,7 @@ Las versiones siguen [Semantic Versioning](https://semver.org/lang/es/): `MAJOR.
 
 ## [Unreleased]
 
+- Añadida la [serie de Python](../guide/languages/python/README.md), con diez módulos L0–L4 y una matriz de compatibilidad y migración.
 - Añadida la [serie de Express.js](../guide/platforms/web/backend/expressjs/README.md), con diez módulos L0–L4, un laboratorio HTTP y una guía de migración de Express 3 y 4 a 5.
 - Incorporada la [serie de Java](../guide/languages/java/README.md) con siete módulos, ejemplos y una matriz de compatibilidad y migración.
 - Añadida la [serie de Node.js](../guide/platforms/web/backend/nodejs/README.md), con mapa L0–L4, doce módulos, ejemplos ejecutables y una matriz de migración.

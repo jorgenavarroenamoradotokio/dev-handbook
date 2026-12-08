@@ -5,9 +5,9 @@
 ---
 
 <!-- BADGES:START -->
-![Tecnologias](https://img.shields.io/badge/Tecnologias-16-blue)
+![Tecnologias](https://img.shields.io/badge/Tecnologias-17-blue)
 ![Guias unicas](https://img.shields.io/badge/Guias_unicas-3-blue)
-![Modulos](https://img.shields.io/badge/Modulos-110-blue)
+![Modulos](https://img.shields.io/badge/Modulos-120-blue)
 ![Categorias](https://img.shields.io/badge/Categorias-7-blue)
 <!-- BADGES:END -->
 
@@ -129,6 +129,17 @@ guide/
   languages/kotlin/Modulo-07-Corrutinas.md
   languages/kotlin/Modulo-08-Anotaciones-JVM.md
   languages/kotlin/README.md
+  languages/python/Modulo-01-Fundamentos.md
+  languages/python/Modulo-02-Datos-y-Funciones.md
+  languages/python/Modulo-03-Objetos-y-Tipado.md
+  languages/python/Modulo-04-Entrada-Salida-y-Errores.md
+  languages/python/Modulo-05-Imports-y-Empaquetado.md
+  languages/python/Modulo-06-Testing-y-Diseno.md
+  languages/python/Modulo-07-Runtime-y-Rendimiento.md
+  languages/python/Modulo-08-Concurrencia.md
+  languages/python/Modulo-09-Operacion-y-Seguridad.md
+  languages/python/Modulo-10-Compatibilidad-y-Arquitectura.md
+  languages/python/README.md
   platforms/mobile/JetpackCompose.md
   platforms/web/backend/expressjs/Modulo-01-Fundamentos-y-Primer-Servicio.md
   platforms/web/backend/expressjs/Modulo-02-Routing-y-Middleware.md
@@ -188,6 +199,7 @@ guide/
 | infrastructure | [Apache Tomcat](./guide/infrastructure/server/tomcat/README.md) | series |
 | languages | [Java](./guide/languages/java/README.md) | series |
 | languages | [Kotlin](./guide/languages/kotlin/README.md) | series |
+| languages | [Python](./guide/languages/python/README.md) | series |
 | platforms | [Jetpack Compose](./guide/platforms/mobile/JetpackCompose.md) | guide |
 | platforms | [Express.js](./guide/platforms/web/backend/expressjs/README.md) | series |
 | platforms | [GraphQL](./guide/platforms/web/backend/graphql/README.md) | series |
