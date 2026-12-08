@@ -17,6 +17,8 @@ Node.js ejecuta JavaScript fuera del navegador. Se utiliza para servidores HTTP,
 
 Para empezar basta con una terminal y un editor. El primer módulo introduce procesos, argumentos y errores. Para los módulos avanzados conviene haber escrito funciones asíncronas y conocer las nociones de HTTP, sistema de archivos y contenedores indicadas en cada capítulo. Los ejemplos usan las APIs integradas de Node.js y omiten dependencias de npm.
 
+Para construir APIs con routers y middleware sobre este runtime, consulta la [serie de Express.js](../expressjs/README.md).
+
 ## Arquitectura general
 
 ```mermaid

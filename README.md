@@ -5,9 +5,9 @@
 ---
 
 <!-- BADGES:START -->
-![Tecnologias](https://img.shields.io/badge/Tecnologias-15-blue)
+![Tecnologias](https://img.shields.io/badge/Tecnologias-16-blue)
 ![Guias unicas](https://img.shields.io/badge/Guias_unicas-3-blue)
-![Modulos](https://img.shields.io/badge/Modulos-100-blue)
+![Modulos](https://img.shields.io/badge/Modulos-110-blue)
 ![Categorias](https://img.shields.io/badge/Categorias-7-blue)
 <!-- BADGES:END -->
 
@@ -130,6 +130,17 @@ guide/
   languages/kotlin/Modulo-08-Anotaciones-JVM.md
   languages/kotlin/README.md
   platforms/mobile/JetpackCompose.md
+  platforms/web/backend/expressjs/Modulo-01-Fundamentos-y-Primer-Servicio.md
+  platforms/web/backend/expressjs/Modulo-02-Routing-y-Middleware.md
+  platforms/web/backend/expressjs/Modulo-03-API-HTTP-y-Validacion.md
+  platforms/web/backend/expressjs/Modulo-04-Internals-y-Errores.md
+  platforms/web/backend/expressjs/Modulo-05-Integraciones-y-Arquitectura.md
+  platforms/web/backend/expressjs/Modulo-06-Seguridad.md
+  platforms/web/backend/expressjs/Modulo-07-Testing-y-Contratos.md
+  platforms/web/backend/expressjs/Modulo-08-Rendimiento-y-Observabilidad.md
+  platforms/web/backend/expressjs/Modulo-09-Despliegue-y-Resiliencia.md
+  platforms/web/backend/expressjs/Modulo-10-Versiones-y-Migraciones.md
+  platforms/web/backend/expressjs/README.md
   platforms/web/backend/graphql/Modulo-01-Fundamentos-Arquitectura.md
   platforms/web/backend/graphql/Modulo-02-Diseno-Estructuracion-Schema.md
   platforms/web/backend/graphql/Modulo-03-Resolvers-DataLoader-Problema-N+1.md
@@ -178,6 +189,7 @@ guide/
 | languages | [Java](./guide/languages/java/README.md) | series |
 | languages | [Kotlin](./guide/languages/kotlin/README.md) | series |
 | platforms | [Jetpack Compose](./guide/platforms/mobile/JetpackCompose.md) | guide |
+| platforms | [Express.js](./guide/platforms/web/backend/expressjs/README.md) | series |
 | platforms | [GraphQL](./guide/platforms/web/backend/graphql/README.md) | series |
 | platforms | [Node.js](./guide/platforms/web/backend/nodejs/README.md) | series |
 | testing | [JUnit](./guide/testing/unit/JUnit.md) | guide |
