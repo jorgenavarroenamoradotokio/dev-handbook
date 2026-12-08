@@ -14,6 +14,7 @@ Las versiones siguen [Semantic Versioning](https://semver.org/lang/es/): `MAJOR.
 
 ## [Unreleased]
 
+- Añadida la [serie de Spring](../guide/platforms/web/backend/spring/README.md), con doce módulos L0–L4, un laboratorio HTTP con Spring Boot 4.2 y una matriz de migración desde Boot 2.7 y 3.x.
 - Añadida la [serie de FastAPI](../guide/platforms/web/backend/fastapi/README.md), con diez módulos L0–L4, un laboratorio de reservas y una matriz de migración desde Pydantic v1.
 - Añadida la [serie de Python](../guide/languages/python/README.md), con diez módulos L0–L4 y una matriz de compatibilidad y migración.
 - Añadida la [serie de Express.js](../guide/platforms/web/backend/expressjs/README.md), con diez módulos L0–L4, un laboratorio HTTP y una guía de migración de Express 3 y 4 a 5.
