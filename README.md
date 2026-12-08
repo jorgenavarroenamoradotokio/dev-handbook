@@ -5,9 +5,9 @@
 ---
 
 <!-- BADGES:START -->
-![Tecnologias](https://img.shields.io/badge/Tecnologias-19-blue)
+![Tecnologias](https://img.shields.io/badge/Tecnologias-20-blue)
 ![Guias unicas](https://img.shields.io/badge/Guias_unicas-3-blue)
-![Modulos](https://img.shields.io/badge/Modulos-142-blue)
+![Modulos](https://img.shields.io/badge/Modulos-154-blue)
 ![Categorias](https://img.shields.io/badge/Categorias-7-blue)
 <!-- BADGES:END -->
 
@@ -72,6 +72,19 @@ guide/
   data/database/redis/Modulo-09-Observabilidad-Troubleshooting.md
   data/database/redis/Modulo-10-Testing-Validacion.md
   data/database/redis/README.md
+  data/kafka/Modulo-01-Fundamentos-y-Laboratorio.md
+  data/kafka/Modulo-02-Log-Replicacion-y-KRaft.md
+  data/kafka/Modulo-03-Productores-y-Contratos.md
+  data/kafka/Modulo-04-Consumidores-y-Grupos.md
+  data/kafka/Modulo-05-Garantias-y-Transacciones.md
+  data/kafka/Modulo-06-Kafka-Connect-y-CDC.md
+  data/kafka/Modulo-07-Kafka-Streams.md
+  data/kafka/Modulo-08-Seguridad-y-Gobernanza.md
+  data/kafka/Modulo-09-Operacion-y-Troubleshooting.md
+  data/kafka/Modulo-10-Rendimiento-y-Resiliencia.md
+  data/kafka/Modulo-11-Testing-y-Proyecto.md
+  data/kafka/Modulo-12-Versiones-y-Migraciones.md
+  data/kafka/README.md
   infrastructure/build-tools/maven/Modulo-01-Ciclo-de-Vida.md
   infrastructure/build-tools/maven/Modulo-02-Modelo-POM.md
   infrastructure/build-tools/maven/Modulo-03-Dependencias.md
@@ -216,6 +229,7 @@ guide/
 | --- | --- | --- |
 | certifications | [CompTIA Security+](./guide/certifications/comptia/security-plus/README.md) | series |
 | data | [Redis](./guide/data/database/redis/README.md) | series |
+| data | [Apache Kafka](./guide/data/kafka/README.md) | series |
 | infrastructure | [Apache Maven](./guide/infrastructure/build-tools/maven/README.md) | series |
 | infrastructure | [Jenkins](./guide/infrastructure/ci-cd/jenkins/README.md) | series |
 | infrastructure | [Docker](./guide/infrastructure/containers/docker/README.md) | series |
