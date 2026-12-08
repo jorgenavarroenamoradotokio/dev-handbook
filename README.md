@@ -5,9 +5,9 @@
 ---
 
 <!-- BADGES:START -->
-![Tecnologias](https://img.shields.io/badge/Tecnologias-17-blue)
+![Tecnologias](https://img.shields.io/badge/Tecnologias-18-blue)
 ![Guias unicas](https://img.shields.io/badge/Guias_unicas-3-blue)
-![Modulos](https://img.shields.io/badge/Modulos-120-blue)
+![Modulos](https://img.shields.io/badge/Modulos-130-blue)
 ![Categorias](https://img.shields.io/badge/Categorias-7-blue)
 <!-- BADGES:END -->
 
@@ -152,6 +152,17 @@ guide/
   platforms/web/backend/expressjs/Modulo-09-Despliegue-y-Resiliencia.md
   platforms/web/backend/expressjs/Modulo-10-Versiones-y-Migraciones.md
   platforms/web/backend/expressjs/README.md
+  platforms/web/backend/fastapi/Modulo-01-Fundamentos.md
+  platforms/web/backend/fastapi/Modulo-02-Contratos-HTTP.md
+  platforms/web/backend/fastapi/Modulo-03-Dependencias-y-Ciclo-de-Vida.md
+  platforms/web/backend/fastapi/Modulo-04-Arquitectura-ASGI-y-Concurrencia.md
+  platforms/web/backend/fastapi/Modulo-05-Integraciones-y-Persistencia.md
+  platforms/web/backend/fastapi/Modulo-06-Seguridad.md
+  platforms/web/backend/fastapi/Modulo-07-Testing-y-Contratos.md
+  platforms/web/backend/fastapi/Modulo-08-Despliegue-y-Observabilidad.md
+  platforms/web/backend/fastapi/Modulo-09-Rendimiento-y-Resiliencia.md
+  platforms/web/backend/fastapi/Modulo-10-Compatibilidad-y-Arquitectura.md
+  platforms/web/backend/fastapi/README.md
   platforms/web/backend/graphql/Modulo-01-Fundamentos-Arquitectura.md
   platforms/web/backend/graphql/Modulo-02-Diseno-Estructuracion-Schema.md
   platforms/web/backend/graphql/Modulo-03-Resolvers-DataLoader-Problema-N+1.md
@@ -202,6 +213,7 @@ guide/
 | languages | [Python](./guide/languages/python/README.md) | series |
 | platforms | [Jetpack Compose](./guide/platforms/mobile/JetpackCompose.md) | guide |
 | platforms | [Express.js](./guide/platforms/web/backend/expressjs/README.md) | series |
+| platforms | [FastAPI](./guide/platforms/web/backend/fastapi/README.md) | series |
 | platforms | [GraphQL](./guide/platforms/web/backend/graphql/README.md) | series |
 | platforms | [Node.js](./guide/platforms/web/backend/nodejs/README.md) | series |
 | testing | [JUnit](./guide/testing/unit/JUnit.md) | guide |
